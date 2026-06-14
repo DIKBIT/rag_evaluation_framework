@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+documents/
+chroma_db/
+config.yaml
+*.csv
+.DS_Store
